@@ -37,21 +37,3 @@
 소통: Slack, 디스코드
 
 협업: JIRA, Notion
-
-<br/>
-
-## ✨ 기술 스택 ✨
-
-MVVM
-
-Combine
-
-Firebase
-
-<br/>
-
-## ✨ 실행 화면 ✨
-
-<br/>
-
-## ✨ 고민한 점 ✨
